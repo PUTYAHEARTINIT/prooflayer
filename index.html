@@ -366,6 +366,51 @@ footer{
 
 /* ===== LOGO SVG INLINE ===== */
 .logo-svg{display:inline-block}
+
+/* ===== INVESTMENT SECTION ===== */
+.invest{background:var(--fg);position:relative;padding:8rem 0;overflow:hidden}
+.invest::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 50% 30%,rgba(158,90,60,.12),transparent);pointer-events:none}
+.invest .section-label{color:var(--bronze)}
+.invest .section-title{color:#faf5ef}
+.invest .section-title em{color:var(--bronze)}
+.invest .section-desc{color:rgba(250,245,239,.6)}
+.invest-thesis{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;margin-top:4rem}
+.invest-left{}
+.invest-right{}
+.invest-highlight{padding:2.5rem;background:rgba(158,90,60,.1);border:1px solid rgba(158,90,60,.2);border-radius:3px;margin-bottom:2rem}
+.invest-highlight h3{font-family:var(--serif);font-size:1.8rem;font-weight:300;color:#faf5ef;margin-bottom:.8rem}
+.invest-highlight p{font-size:.9rem;line-height:1.7;color:rgba(250,245,239,.55);font-weight:300}
+.invest-highlight .big-num{font-family:var(--serif);font-size:3.2rem;font-weight:300;color:var(--bronze);line-height:1;margin-bottom:.5rem}
+.invest-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:2rem}
+.invest-stat{padding:1.5rem;background:rgba(250,245,239,.04);border:1px solid rgba(250,245,239,.06);border-radius:3px;text-align:center}
+.invest-stat .num{font-family:var(--serif);font-size:2rem;font-weight:300;color:var(--bronze);line-height:1}
+.invest-stat .lbl{font-size:.72rem;color:rgba(250,245,239,.4);margin-top:.4rem;letter-spacing:.06em;text-transform:uppercase}
+.use-of-funds{margin-top:3rem}
+.use-of-funds h3{font-family:var(--serif);font-size:1.4rem;font-weight:300;color:#faf5ef;margin-bottom:1.5rem}
+.fund-bar{display:flex;flex-direction:column;gap:.8rem}
+.fund-item{display:flex;align-items:center;gap:1rem}
+.fund-label{font-size:.82rem;color:rgba(250,245,239,.5);width:180px;flex-shrink:0;font-weight:300}
+.fund-track{flex:1;height:6px;background:rgba(250,245,239,.06);border-radius:3px;overflow:hidden;position:relative}
+.fund-fill{height:100%;border-radius:3px;background:linear-gradient(90deg,var(--accent),var(--bronze))}
+.fund-pct{font-size:.78rem;color:var(--bronze);width:40px;text-align:right;font-weight:400}
+.invest-returns{margin-top:3rem;padding:2.5rem;background:rgba(250,245,239,.03);border:1px solid rgba(250,245,239,.06);border-radius:3px}
+.invest-returns h3{font-family:var(--serif);font-size:1.4rem;font-weight:300;color:#faf5ef;margin-bottom:1.5rem}
+.returns-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.return-card{text-align:center;padding:1.2rem}
+.return-card .yr{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(250,245,239,.35);margin-bottom:.6rem}
+.return-card .val{font-family:var(--serif);font-size:1.6rem;font-weight:300;color:#faf5ef}
+.return-card .mult{font-size:.8rem;color:var(--bronze);margin-top:.3rem}
+.invest-cta-box{margin-top:3rem;text-align:center;padding:3rem;background:linear-gradient(135deg,rgba(158,90,60,.15),rgba(158,90,60,.05));border:1px solid rgba(158,90,60,.25);border-radius:3px}
+.invest-cta-box h3{font-family:var(--serif);font-size:1.8rem;font-weight:300;color:#faf5ef;margin-bottom:.8rem}
+.invest-cta-box p{font-size:.9rem;color:rgba(250,245,239,.5);font-weight:300;margin-bottom:1.5rem;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.7}
+.invest-cta-box .btn-invest{display:inline-block;padding:1rem 3rem;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#faf5ef;border:none;border-radius:2px;font-family:var(--sans);font-size:.9rem;font-weight:500;letter-spacing:.08em;cursor:pointer;transition:all .3s;text-decoration:none;text-transform:uppercase}
+.invest-cta-box .btn-invest:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(158,90,60,.3)}
+.invest-badge{display:inline-block;font-size:.65rem;letter-spacing:.15em;text-transform:uppercase;color:var(--bronze);border:1px solid rgba(176,112,68,.3);padding:.3rem .8rem;border-radius:2px;margin-bottom:1.5rem}
+@media(max-width:900px){
+  .invest-thesis{grid-template-columns:1fr}
+  .returns-grid{grid-template-columns:1fr}
+  .invest-stats{grid-template-columns:1fr}
+}
 </style>
 </head>
 <body>
@@ -386,6 +431,7 @@ footer{
     <a href="#integrations">Integrations</a>
     <a href="#impact">Impact</a>
     <a href="#roadmap">Roadmap</a>
+    <a href="#invest">Invest</a>
     <a href="#cta" class="nav-cta">Request API Access</a>
   </div>
 </nav>
@@ -675,6 +721,108 @@ footer{
           <div class="timeline-desc">Become the verification standard across major platforms, embed ProofLayer API into social media, launch the global Authenticity Compliance Network, and expand internationally through regulatory partnerships.</div>
         </div>
         <div class="timeline-spacer"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- INVESTMENT OPPORTUNITY -->
+<section class="invest" id="invest">
+  <div class="container">
+    <div class="invest-thesis">
+      <div class="invest-left reveal">
+        <span class="invest-badge">Investor Opportunity</span>
+        <p class="section-label">The Opportunity of a Lifetime</p>
+        <h2 class="section-title">Own a piece of the infrastructure that will <em>verify reality itself</em></h2>
+        <p class="section-desc" style="margin-top:1.5rem;">The $40B synthetic media fraud crisis has no solution at scale. ProofLayer is building the definitive answer — forensic AI infrastructure that becomes the global standard for digital authenticity. Early investors are positioned to capture outsized returns as verification becomes mandatory across every platform, government, and financial institution on earth.</p>
+
+        <div class="invest-highlight" style="margin-top:2.5rem;">
+          <div class="big-num">$40B+</div>
+          <h3>The Problem We Solve</h3>
+          <p>Projected losses from synthetic media fraud by 2027. No incumbent solution exists at scale. ProofLayer is building the verification infrastructure the world urgently needs — and the window to invest at the ground floor is closing.</p>
+        </div>
+
+        <div class="invest-stats">
+          <div class="invest-stat reveal">
+            <div class="num">96%</div>
+            <div class="lbl">Deepfakes Undetected</div>
+          </div>
+          <div class="invest-stat reveal reveal-delay-1">
+            <div class="num">4M+</div>
+            <div class="lbl">Created Monthly</div>
+          </div>
+          <div class="invest-stat reveal reveal-delay-2">
+            <div class="num">78%</div>
+            <div class="lbl">Enterprises Unprotected</div>
+          </div>
+          <div class="invest-stat reveal reveal-delay-3">
+            <div class="num">0</div>
+            <div class="lbl">Scaled Competitors</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="invest-right reveal reveal-delay-2">
+        <div class="invest-returns">
+          <h3>Projected Valuation Growth</h3>
+          <p style="font-size:.85rem;color:rgba(250,245,239,.4);font-weight:300;margin-bottom:1.5rem;line-height:1.7;">Based on SaaS infrastructure multiples and comparable exits in cybersecurity and compliance technology.</p>
+          <div class="returns-grid">
+            <div class="return-card">
+              <div class="yr">Year 1</div>
+              <div class="val">$15M</div>
+              <div class="mult">Enterprise API launch + first gov contracts</div>
+            </div>
+            <div class="return-card">
+              <div class="yr">Year 3</div>
+              <div class="val">$150M</div>
+              <div class="mult">Institutional penetration + platform integrations</div>
+            </div>
+            <div class="return-card">
+              <div class="yr">Year 5</div>
+              <div class="val">$1B+</div>
+              <div class="mult">Global infrastructure standard + regulatory mandate</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="use-of-funds">
+          <h3>Use of Funds</h3>
+          <div class="fund-bar">
+            <div class="fund-item">
+              <span class="fund-label">AI Research and Development</span>
+              <div class="fund-track"><div class="fund-fill" style="width:40%"></div></div>
+              <span class="fund-pct">40%</span>
+            </div>
+            <div class="fund-item">
+              <span class="fund-label">Enterprise Sales Team</span>
+              <div class="fund-track"><div class="fund-fill" style="width:25%"></div></div>
+              <span class="fund-pct">25%</span>
+            </div>
+            <div class="fund-item">
+              <span class="fund-label">Infrastructure and Scale</span>
+              <div class="fund-track"><div class="fund-fill" style="width:20%"></div></div>
+              <span class="fund-pct">20%</span>
+            </div>
+            <div class="fund-item">
+              <span class="fund-label">Legal and Compliance</span>
+              <div class="fund-track"><div class="fund-fill" style="width:10%"></div></div>
+              <span class="fund-pct">10%</span>
+            </div>
+            <div class="fund-item">
+              <span class="fund-label">Operations</span>
+              <div class="fund-track"><div class="fund-fill" style="width:5%"></div></div>
+              <span class="fund-pct">5%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="invest-cta-box">
+          <h3>This Is Your Moment</h3>
+          <p>ProofLayer is raising its seed round from a select group of strategic investors who understand that authenticity infrastructure is the next trillion-dollar category. Allocation is limited and this round will close.</p>
+          <a href="mailto:stevenrussell94@gmail.com?subject=ProofLayer%20Investment%20Inquiry" class="btn-invest">Request Investor Deck →</a>
+          <p style="font-size:.7rem;color:rgba(250,245,239,.3);margin-top:1rem;margin-bottom:0;">Accredited investors only. Forward-looking projections are not guarantees of future performance.</p>
+        </div>
       </div>
     </div>
   </div>
